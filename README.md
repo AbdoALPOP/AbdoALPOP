@@ -1,20 +1,22 @@
-# 🙋‍♂️ Hi there, I'm Abdelrahman
+# 🙋‍♂️ Hello, I'm Abdelrahman Ragab
 
-***💎 𝘛𝘖𝘗 𝘙𝘈𝘛𝘌𝘋 𝘗𝘓𝘜𝘚 | 🚀 8+ 𝘠𝘌𝘈𝘙𝘚 | 📦 130+ 𝘗𝘙𝘖𝘑𝘌𝘊𝘛𝘚 | ⏱️ 2,390+ 𝘏𝘖𝘜𝘙𝘚 𝘖𝘕 𝘜𝘗𝘞𝘖𝘙𝘒***
+**💎 𝘛𝘖𝘗 𝘙𝘈𝘛𝘌𝘋 | 🚀 8+ 𝘠𝘌𝘈𝘙𝘚 | 📦 170+ 𝘗𝘙𝘖𝘑𝘌𝘊𝘛𝘚 | ⏱️ 2,450+ 𝘏𝘖𝘜𝘙𝘚 𝘖𝘕 𝘜𝘗𝘞𝘖𝘙𝘒**
 
-**Technical Writer & Docs Engineer** for SaaS, B2B, and API-first products.
+**Technical Writer & Docs Engineer | Business Analyst & Requirements Engineer** for SaaS, B2B, Enterprise, and API-first products.
 
-Your team ships fast, but your documentation struggles to keep up. I build and maintain complete documentation systems (content, diagrams, videos, and docs sites) that cut support tickets by up to **60%**, speed up developer onboarding, and rank on Google (**SEO**) and AI answer engines (**AEO**).
 
 I've supported teams including **Ethyca, Lucidya, AppFlowy, IPinfo, Globitel, Folio, and WhitePenguin**.
 
 ## 💯 What I Handle End to End
 
-- 📚 **Help Centers & Knowledge Bases**: Searchable, well-structured support content that helps customers solve problems on their own.
-- 🧩 **API & Developer Documentation**: Developer portals, API references, integration guides, webhooks, code samples, and docs-as-code workflows.
-- 📖 **User Guides, Tutorials & Internal Docs**: Onboarding guides, how-tos, troubleshooting, and SOPs.
-- 🌐 **Documentation Portals & Maintenance**: Docs sites built, published, and kept current with every release.
-
+- **Help Centers & Knowledge Bases**: Searchable, well-structured support content that helps customers solve problems on their own.
+- **API & Developer Documentation**: Developer portals, API references, integration guides, webhooks, code samples, and docs-as-code workflows.
+- **User Guides, Tutorials & Internal Docs**: Onboarding guides, how-tos, troubleshooting, and SOPs.
+- **Documentation Portals & Maintenance**: Docs sites built, published, and kept current with every release.
+- **Operation Manuals & Specifications**: Standard Operating Procedures (SOPs), Operations Manuals with BPMN Diagrams.
+- **Requirements & Business Analysis Documents**: Business Requirements Document (BRD), Functional Specifications Document (FSD), Software Requirements Specification (SRS) Document, Product Requirements Document (PRD).
+- Requirements Engineering: Use Case Document, User Story with Acceptance Criteria, Architecture & UML Diagrams, Functional & Non-functional Requirements Document.
+- 
 ## 🧰 Everything in One Contract
 
 - 🏙️ Architecture diagrams, flowcharts, and process maps
