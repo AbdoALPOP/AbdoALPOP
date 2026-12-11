@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./abdelrahman-ragab-on-github.png" alt="Abdelrahman Ragab, Technical Writer and Business Analyst" width="100%">
+</p>
 
 # 🙋‍♂️ Hello, I'm [Abdelrahman Ragab](https://www.linkedin.com/in/abdelrahman-ragab/)
 
